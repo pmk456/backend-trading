@@ -1,0 +1,13 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local files
+.env
+.env.local
+db.sqlite3
+.DS_Store
+.vscode/
+.idea/
